@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>私人家教平台</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #f8fbff;
+      color: #333;
+    }
+    header {
+      background-color: #2980b9;
+      color: white;
+      padding: 20px 40px;
+      text-align: center;
+    }
+    nav {
+      background-color: #3498db;
+      display: flex;
+      justify-content: center;
+      padding: 10px;
+    }
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 15px;
+      font-weight: bold;
+    }
+    nav a:hover {
+      text-decoration: underline;
+    }
+    section {
+      padding: 40px;
+    }
+    .teacher-filter {
+      background-color: #eaf4fc;
+      padding: 20px;
+      border-radius: 8px;
+      margin-top: 20px;
+    }
+    .teacher-card {
+      background-color: white;
+      border: 1px solid #ccc;
+      padding: 15px;
+      margin: 15px 0;
+      border-radius: 6px;
+    }
+    footer {
+      background-color: #2980b9;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>優質私人家教平台</h1>
+    <p>幫助您快速找到合適的家教老師</p>
+  </header>
+
+  <nav>
+    <a href="#home">首頁</a>
+    <a href="#teachers">老師分類</a>
+    <a href="#booking">預約教學</a>
+    <a href="#about">關於我們</a>
+    <a href="#contact">聯絡我們</a>
+  </nav>
+
+  <section id="home">
+    <h2>歡迎來到我們的家教平台</h2>
+    <p>這裡匯集各科優質家教老師，讓家長輕鬆找到最合適的教學資源。</p>
+  </section>
+
+  <section id="teachers">
+    <h2>老師分類與篩選</h2>
+    <div class="teacher-filter">
+      <label>科目：
+        <select>
+          <option>全部</option>
+          <option>數學</option>
+          <option>英文</option>
+          <option>理化</option>
+          <option>程式設計</option>
+        </select>
+      </label>
+      <label>價格/小時：
+        <select>
+          <option>全部</option>
+          <option>500以下</option>
+          <option>500-800</option>
+          <option>800以上</option>
+        </select>
+      </label>
+      <label>老師年齡：
+        <select>
+          <option>不限</option>
+          <option>20-30歲</option>
+          <option>30-40歲</option>
+          <option>40歲以上</option>
+        </select>
+      </label>
+    </div>
+
+    <div class="teacher-card">
+      <h3>李老師</h3>
+      <p>科目：數學、物理</p>
+      <p>價格：700元/小時</p>
+      <p>年齡：32歲</p>
+    </div>
+
+    <div class="teacher-card">
+      <h3>陳老師</h3>
+      <p>科目：英文</p>
+      <p>價格：600元/小時</p>
+      <p>年齡：28歲</p>
+    </div>
+  </section>
+
+  <section id="booking">
+    <h2>預約教學</h2>
+    <p>請填寫以下表單，我們將為您安排合適老師。</p>
+    <form>
+      <label>學生姓名：<input type="text" name="name" required></label><br><br>
+      <label>聯絡電話：<input type="tel" name="phone" required></label><br><br>
+      <label>希望科目：<input type="text" name="subject"></label><br><br>
+      <label>希望時段：<input type="text" name="time"></label><br><br>
+      <button type="submit">送出預約</button>
+    </form>
+  </section>
+
+  <section id="about">
+    <h2>關於我們</h2>
+    <p>我們是一群熱衷於教育的老師組成的團隊，致力於提供個人化且高品質的家教服務。</p>
+  </section>
+
+  <section id="contact">
+    <h2>聯絡我們</h2>
+    <p>Email：tutor@example.com</p>
+    <p>電話：02-1234-5678</p>
+    <p>地址：台北市中正區教育路100號</p>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 私人家教平台. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
